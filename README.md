@@ -11,3 +11,4 @@ The project list is loaded from Supabase REST API. The browser uses the Supabase
 ## Update workflow
 
 Connect this GitHub repository to Cloudflare Workers Builds (or Cloudflare Pages) and set the production branch to `main`. Each commit pushed to `main` can then trigger a new deployment.
+NOVA deployment update
